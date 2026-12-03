@@ -36,6 +36,7 @@
       </div>
       <div class="header-right">
         <a class="header-phone" href="tel:+919884000171">+91 98840 00171</a>
+        <a class="btn btn-call header-call" href="tel:+919884000171" aria-label="Call us"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call Us</span></a>
         <a class="btn btn-light desktop-book-btn" href="#book">Book consultation</a>
         <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
           <span></span>
@@ -59,7 +60,10 @@
           <span class="chip">✓ Scans reviewed</span>
           <span class="chip">✓ Insurance support</span>
         </div>
-        <a class="btn btn-aqua" href="#book">Book my consultation</a>
+        <div class="hero-ctas">
+          <a class="btn btn-aqua" href="#book">Book my consultation</a>
+          <a class="btn btn-outline-light" href="tel:+919884000171"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg> Call Us</a>
+        </div>
       </div>
       <div class="hero-video">
         <div class="video-frame">
@@ -190,22 +194,18 @@
         <p>See actual hernia repair outcomes from our patients.</p>
       </div>
     </div>
-    <div class="gallery" id="gallery">
-      <!-- <div class="gcard">
-        <div class="gimg g2"><img src="./assests/image2.jpg" alt="Patient results"></div><span>Patient results</span>
-      </div> -->
+    <div class="auto-scroll" id="gallery">
+     <div class="auto-scroll-track gallery-track">
       <div class="gcard">
         <div class="gimg g3"><img src="./assests/image3.jpg" alt="Dr. Preethi"></div><span>Patient results</span>
       </div>
       <div class="gcard">
         <div class="gimg g4"><img src="./assests/image4.jpg" alt="Clinic View"></div><span>Patient results</span>
       </div>
-      <!-- <div class="gcard">
-        <div class="gimg g5"><img src="./assests/image5.jpg" alt="Marina's Clinic"></div><span>Patient results</span>
-      </div> -->
       <div class="gcard">
         <div class="gimg g6"><img src="./assests/image6.jpg" alt="Marina's Clinic"></div><span>Patient results</span>
       </div>
+     </div>
     </div>
   </section>
 
@@ -365,8 +365,10 @@
         <span class="eyebrow">— Patient reviews —</span>
         <h2>Calm words from people who came in <em>worried.</em></h2>
       </div>
-      <div class="review-grid">
-        <div class="review reveal">
+    </div>
+    <div class="auto-scroll auto-scroll-reverse">
+      <div class="auto-scroll-track review-track">
+        <div class="review">
           <div class="review-top"><span class="gbadge">G</span><span class="stars">★★★★★</span><span
               class="review-src">Google review</span></div>
           <p>"She explained exactly what kind of hernia I had and why it kept bulging. No pressure at all just honest
@@ -375,7 +377,7 @@
             <div><b>Latha D.</b><span>Google review</span></div>
           </div>
         </div>
-        <div class="review reveal">
+        <div class="review">
           <div class="review-top"><span class="gbadge">G</span><span class="stars">★★★★★</span><span
               class="review-src">Google review</span></div>
           <p>"Respectful conversation from start to finish. My scan was reviewed properly and both open and laparoscopic
@@ -584,7 +586,10 @@
       <span class="eyebrow eyebrow-dark">— One final step —</span>
       <h2>Ignoring the bulge will not make it smaller. A proper evaluation will.</h2>
       <p>Reserve your consultation with Dr. Preethi Mrinalini and finally get lasting relief from your hernia.</p>
-      <a class="btn btn-aqua" href="#book">Book my consultation</a>
+      <div class="hero-ctas center">
+        <a class="btn btn-aqua" href="#book">Book my consultation</a>
+        <a class="btn btn-outline-light" href="tel:+919884000171"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg> Call Us</a>
+      </div>
       <div class="hero-chips center">
         <span class="chip">✓ Limited slots per week</span>
         <span class="chip">✓ Scans reviewed</span>
@@ -645,7 +650,10 @@
   <div class="sticky-bar">
     <span>Limited consultation slots this week</span>
     <b id="countdown">11:52</b>
-    <a class="btn btn-light" href="#book">Reserve my slot</a>
+    <div class="sticky-actions">
+      <a class="btn btn-call" href="tel:+919884000171"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg> Call Us</a>
+      <a class="btn btn-light" href="#book">Reserve my slot</a>
+    </div>
   </div>
 
   <script src="index.js"></script>

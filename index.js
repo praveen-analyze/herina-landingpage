@@ -58,6 +58,22 @@ updateScore();
 const track = document.getElementById('marqueeTrack');
 if (track) track.innerHTML += track.innerHTML;
 
+// ---------- Auto-scroll carousels (gallery + reviews) ----------
+document.querySelectorAll('.auto-scroll-track').forEach(t => {
+  const originals = Array.from(t.children);
+  // Repeat the set until one half is wider than the screen, then double it for a seamless loop
+  let guard = 0;
+  while (t.scrollWidth < window.innerWidth * 1.2 && guard++ < 6) {
+    originals.forEach(n => t.appendChild(n.cloneNode(true)));
+  }
+  Array.from(t.children).forEach(n => {
+    const c = n.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    t.appendChild(c);
+  });
+  t.style.setProperty('--dur', (t.children.length * 4) + 's');
+});
+
 // ---------- Scroll reveal ----------
 const io = new IntersectionObserver(entries => {
   entries.forEach(e => {
@@ -129,7 +145,7 @@ if (form) {
 
     fetch(SHEET_ENDPOINT, {
       method: 'POST',
-      body: JSON.stringify({ name, phone, condition, time }),
+      body: JSON.stringify({ name, phone, condition, time, source: location.href }),
       headers: { 'Content-Type': 'text/plain;charset=utf-8' }
     })
       .catch(err => {
